@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block isi %}
+    <h1>Kumpulan Proyek</h1>
+    <p>Berikut adalah beberapa karya yang telah saya kerjakan baik secara pribadi maupun dalam tim:</p>
+
+    <div class="grid-proyek">
+        {% for proyek in daftar_proyek %}
+        <div class="item-proyek">
+            <h3>{{ proyek.0 }}</h3>
+            <p>{{ proyek.1 }}</p>
+            <p><strong>Teknologi yang digunakan:</strong> {{ proyek.2 }}</p>
+        </div>
+        {% endfor %}
+    </div>
+{% endblock %}

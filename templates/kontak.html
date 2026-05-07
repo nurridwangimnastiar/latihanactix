@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block isi %}
+    <h1>Hubungi Saya</h1>
+    <p>Jika Anda tertarik untuk bekerja sama, memiliki pertanyaan, atau sekadar ingin berdiskusi, silakan hubungi saya melalui jalur berikut atau kirimkan pesan menggunakan formulir di bawah ini:</p>
+
+    <div class="kartu">
+        <h3>Informasi Kontak</h3>
+        <ul>
+            <li>Email: <a href="mailto:emailanda@contoh.com">emailanda@contoh.com</a></li>
+            <li>Telepon/WhatsApp: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/namakamu" target="_blank">linkedin.com/in/namakamu</a></li>
+            <li>GitHub: <a href="https://github.com/namakamu" target="_blank">github.com/namakamu</a></li>
+        </ul>
+    </div>
+
+    <div class="kartu">
+        <h3>Kirim Pesan</h3>
+        <form class="form-kontak">
+            <div>
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div>
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" placeholder="nama@contoh.com" required>
+            </div>
+            <div>
+                <label for="pesan">Isi Pesan</label>
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="tombol-kirim">Kirim Pesan</button>
+        </form>
+    </div>
+{% endblock %}
